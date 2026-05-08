@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>For Radhu ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+
+<div id="passwordScreen">
+
+<div class="password-card">
+
+<h1>For Radhu ❤️</h1>
+
+<p>
+A little universe built only for you ❤️
+</p>
+
+<input
+type="password"
+id="passwordInput"
+placeholder="Enter Password">
+
+<button id="unlockBtn">
+Unlock ❤️
+</button>
+
+<div id="wrongPassword"></div>
+
+</div>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio id="mainMusic" loop>
+<source src="favourite.mp3" type="audio/mp3">
+</audio>
+
+<audio id="secondaryMusic"></audio>
+
+<!-- FLOATING HEARTS -->
+
+<div class="background-hearts"></div>
+
+<!-- PAGE 1 -->
+
+<section class="page active" id="page1">
+
+<div class="royal-card">
+
+<h1 class="main-title">
+I'm Sorry Radhu ❤️
+</h1>
+
+<p id="typeText"
+class="main-text"></p>
+
+<button onclick="nextPage(2)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 2 -->
+
+<section class="page" id="page2">
+
+<div class="royal-card">
+
+<h1 class="page-title">
+A Confession 🥺
+</h1>
+
+<p class="letter">
+
+When you panicked today...
+
+I realized how deeply you love me.
+
+And suddenly every achievement
+felt tiny compared to your tears.
+
+</p>
+
+<div class="quote-box">
+
+"Even AIR 1 means nothing if Radhu is upset."
+
+</div>
+
+<button onclick="nextPage(3)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 3 -->
+
+<section class="page" id="page3">
+
+<div class="royal-card photo-page">
+
+<h1 class="page-title">
+Our Beautiful Story ❤️
+</h1>
+
+<div class="photo-grid">
+
+<div class="photo-card">
+<img src="couple1.jpg" alt="">
+<div class="caption">
+The day my world became beautiful ❤️
+</div>
+</div>
+
+<div class="photo-card">
+<img src="couple2.jpg" alt="">
+<div class="caption">
+My safest place forever 🥺
+</div>
+</div>
+
+<div class="photo-card">
+<img src="couple3.jpg" alt="">
+<div class="caption">
+You make life magical ✨
+</div>
+</div>
+
+<div class="photo-card">
+<img src="couple4.jpg" alt="">
+<div class="caption">
+Every moment with you matters ❤️
+</div>
+</div>
+
+<div class="photo-card">
+<img src="couple5.jpg" alt="">
+<div class="caption">
+My favorite smile 😭❤️
+</div>
+</div>
+
+<div class="photo-card">
+<img src="couple6.jpg" alt="">
+<div class="caption">
+Forever starts with us ❤️
+</div>
+</div>
+
+</div>
+
+<button onclick="nextPage(4)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section class="page" id="page4">
+
+<div class="royal-card photo-page">
+
+<h1 class="page-title">
+The Girl I Adore 🌸
+</h1>
+
+<div class="photo-grid">
+
+<div class="photo-card">
+<img src="child1.jpg">
+<div class="caption">
+Little Radhu 😭❤️
+</div>
+</div>
+
+<div class="photo-card">
+<img src="child2.jpg">
+<div class="caption">
+Born adorable 🥺
+</div>
+</div>
+
+<div class="photo-card">
+<img src="single1.jpg">
+<div class="caption">
+How are you THIS pretty 😭
+</div>
+</div>
+
+<div class="photo-card">
+<img src="single2.jpg">
+<div class="caption">
+My favorite face ❤️
+</div>
+</div>
+
+<div class="photo-card">
+<img src="single3.jpg">
+<div class="caption">
+My peace ✨
+</div>
+</div>
+
+<div class="photo-card">
+<img src="single4.jpg">
+<div class="caption">
+My comfort person 🥺
+</div>
+</div>
+
+<div class="photo-card">
+<img src="single5.jpg">
+<div class="caption">
+Stars envy you ❤️
+</div>
+</div>
+
+</div>
+
+<button onclick="nextPage(5)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 5 -->
+
+<section class="page" id="page5">
+
+<div class="royal-card">
+
+<h1 class="page-title">
+Please Watch This ❤️
+</h1>
+
+<video controls playsinline>
+<source src="sorry.mp4" type="video/mp4">
+</video>
+
+<div class="love-note">
+Every word here comes from my heart ❤️
+</div>
+
+<button onclick="nextPage(6)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 6 -->
+
+<section class="page" id="page6">
+
+<div class="royal-card">
+
+<h1 class="page-title">
+Forgiveness Meter ❤️
+</h1>
+
+<input
+type="range"
+min="0"
+max="100"
+value="0"
+id="forgiveSlider">
+
+<div id="meterText">
+Danger Level : EXTREME 😭
+</div>
+
+<button onclick="nextPage(7)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 7 -->
+
+<section class="page" id="page7">
+
+<div class="royal-card">
+
+<h1 class="page-title">
+Relationship Quiz 😂
+</h1>
+
+<p class="main-text">
+Who is the biggest clown here?
+</p>
+
+<button onclick="correctAnswer(this)">
+ME 🤡
+</button>
+
+<button onclick="wrongAnswer()">
+YOU
+</button>
+
+<div id="quizResult"></div>
+
+<button onclick="nextPage(8)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 8 -->
+
+<section class="page" id="page8">
+
+<div class="royal-card">
+
+<h1 class="page-title">
+Catch The Hearts ❤️
+</h1>
+
+<div id="gameArea"></div>
+
+<div class="score">
+Score :
+<span id="score">0</span>
+</div>
+
+<button onclick="nextPage(9)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 9 -->
+
+<section class="page" id="page9">
+
+<div class="royal-card">
+
+<h1 class="page-title">
+Love Calculator ❤️
+</h1>
+
+<button onclick="generateLove()">
+Calculate ❤️
+</button>
+
+<div id="loveResult"></div>
+
+<div class="love-note">
+Impossible for me to love you less ❤️
+</div>
+
+<button onclick="nextPage(10)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 10 -->
+
+<section class="page" id="page10">
+
+<div class="royal-card">
+
+<h1 class="page-title">
+One Last Question 🥺
+</h1>
+
+<p class="letter">
+
+Can this emotionally stupid idiot
+get forgiven?
+
+</p>
+
+<button onclick="forgiveMe()">
+Forgive Me ❤️
+</button>
+
+<div id="finalMessage">
+
+THANK YOU FOR STAYING ❤️😭
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
